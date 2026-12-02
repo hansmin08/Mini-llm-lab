@@ -1,0 +1,23 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Model checkpoints
+models/*.npz
+models/*checkpoint*.json
+
+# Test and development cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+*.log
